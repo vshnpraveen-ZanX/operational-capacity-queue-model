@@ -17,7 +17,7 @@ High-volume support and operations teams frequently face uneven arrival spikes r
 ## What's Inside
 * `Inputs` tab — Central assumptions for client volume, working days, associate capacity, and lever toggles.
 * `Daily_Model` tab — Day-by-day queue, backlog, and SLA tracking schedule (2027-02-15 to 2027-04-01) with circular-reference-safe formulas.
-* `screenshots/` — *(Optional)* Add a screenshot of your summary/dashboard view so reviewers can inspect the layout at a glance.
+![Dashboard Preview](dashboard_screenshot.png)
 
 ## How to Use It
 1. Download the `.xlsx` file from this repository.
